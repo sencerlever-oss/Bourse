@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://wvitibyzpzxignwiqfmr.supabase.co; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Suis ton portefeuille de Bourse et tes valeurs. Tes lignes restent dans ton navigateur.">
+<meta name="theme-color" content="#EAF0FA">
+<meta name="referrer" content="strict-origin">
+<meta name="apple-mobile-web-app-title" content="Embellie">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icones/192.png">
+<link rel="apple-touch-icon" href="icones/180.png">
+<title>Embellie</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="web.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><clipPath id="coupe"><circle r="26"></circle></clipPath></svg>
+<div id="scene" aria-hidden="true">
+  <svg id="ciel" preserveAspectRatio="none">
+    <path id="sol"></path>
+    <line id="veille"></line>
+    <path id="trait"></path>
+    <path id="compare"></path>
+    <circle id="point" r="6"></circle>
+    <g id="astre"><path id="astre-forme"></path><g id="astre-logo"></g></g>
+  </svg>
+  <div id="veille-txt"></div>
+</div>
+<div id="legende" aria-live="polite">
+  <p id="leg-titre"></p>
+  <p id="leg-valeur"></p>
+  <p id="leg-delta"></p>
+  <p id="leg-etat"></p>
+</div>
+<header id="barre">
+  <button id="b-retour" class="rond" aria-label="Retour" hidden></button>
+  <div id="mini"><svg viewBox="-60 -60 120 120" aria-hidden="true"><path></path><g></g></svg><b></b><span></span></div>
+  <span class="vide"></span>
+  <button id="b-fav" class="rond" aria-label="Suivre cette valeur" hidden></button>
+  <button id="b-reglages" class="rond" aria-label="Réglages"></button>
+  <button id="b-plus" class="rond" aria-label="Ajouter une valeur"></button>
+</header>
+<main id="pages">
+  <section class="page" id="p-portefeuille" aria-label="Portefeuille"></section>
+  <section class="page" id="p-bilan" aria-label="Bilan"></section>
+  <section class="page" id="p-marches" aria-label="Marchés"></section>
+  <section class="page" id="p-favoris" aria-label="Favoris"></section>
+  <section class="page" id="p-alertes" aria-label="Alertes"></section>
+  <section class="page" id="p-detail" aria-label="Détail de la valeur"></section>
+</main>
+<svg id="vol" viewBox="-60 -60 120 120" aria-hidden="true" hidden><path></path><g></g></svg>
+<nav id="nav" aria-label="Onglets">
+  <svg id="nav-forme" viewBox="-60 -60 120 120" aria-hidden="true"><path></path></svg>
+</nav>
+<svg id="tire" viewBox="-60 -60 120 120" aria-hidden="true"><path></path></svg>
+<div id="voile" hidden></div>
+<div id="feuille" role="dialog" aria-modal="true" hidden></div>
+<div id="toast" role="status"></div>
+<script src="formes.js"></script>
+<script src="calcul.js"></script>
+<script src="moteur.js"></script>
+<script src="logos.js"></script>
+<script src="avis.js"></script>
+<script src="web.js"></script>
+<script src="scene.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

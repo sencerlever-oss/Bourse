@@ -1,0 +1,10 @@
+/* Ce que le site ajoute à l'application : une colonne centrée sur les grands écrans et des repères pour la souris et le clavier. */
+html{background:#EAF0FA}
+.corps{padding-left:max(20px,calc(50vw - 360px));padding-right:max(20px,calc(50vw - 360px))}
+#barre{padding-left:max(14px,calc(50vw - 366px));padding-right:max(14px,calc(50vw - 366px))}
+#legende{left:max(22px,calc(50vw - 358px))}
+@media (min-width:640px){
+  #feuille{left:max(0px,calc(50vw - 280px));right:max(0px,calc(50vw - 280px));bottom:0}
+  .page{scrollbar-width:thin}
+}
+@media (hover:hover){button:not(:disabled),select,summary{cursor:pointer}}
