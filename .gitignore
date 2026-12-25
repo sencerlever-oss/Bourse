@@ -1,0 +1,10 @@
+cle/
+out/
+*.keystore
+*.pass
+*.class
+app/dev*.html
+dev/vues/
+essais/vues/
+essais/com/
+essais/logos/

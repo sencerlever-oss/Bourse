@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="r_bilan">Mon bilan</string>
+    <string name="r_ajout">Ajouter une ligne</string>
+    <string name="r_cherche">Chercher une valeur</string>
+</resources>

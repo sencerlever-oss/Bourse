@@ -1,0 +1,12 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/fond_widget" android:clipToOutline="true" android:theme="@android:style/Theme.DeviceDefault.Light">
+    <ImageView android:id="@+id/image" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:contentDescription="Embellie"/>
+    <FrameLayout android:id="@+id/z0" android:layout_width="match_parent" android:layout_height="38dp" android:visibility="gone" android:foreground="?android:attr/selectableItemBackground"/>
+    <FrameLayout android:id="@+id/z1" android:layout_width="match_parent" android:layout_height="38dp" android:visibility="gone" android:foreground="?android:attr/selectableItemBackground"/>
+    <FrameLayout android:id="@+id/z2" android:layout_width="match_parent" android:layout_height="38dp" android:visibility="gone" android:foreground="?android:attr/selectableItemBackground"/>
+    <FrameLayout android:id="@+id/z3" android:layout_width="match_parent" android:layout_height="38dp" android:visibility="gone" android:foreground="?android:attr/selectableItemBackground"/>
+    <FrameLayout android:id="@+id/z4" android:layout_width="match_parent" android:layout_height="38dp" android:visibility="gone" android:foreground="?android:attr/selectableItemBackground"/>
+    <FrameLayout android:id="@+id/z5" android:layout_width="match_parent" android:layout_height="38dp" android:visibility="gone" android:foreground="?android:attr/selectableItemBackground"/>
+    <FrameLayout android:id="@+id/z6" android:layout_width="match_parent" android:layout_height="38dp" android:visibility="gone" android:foreground="?android:attr/selectableItemBackground"/>
+    <FrameLayout android:id="@+id/z7" android:layout_width="match_parent" android:layout_height="38dp" android:visibility="gone" android:foreground="?android:attr/selectableItemBackground"/>
+    <FrameLayout android:id="@+id/maj" android:layout_width="48dp" android:layout_height="48dp" android:layout_gravity="top|end" android:contentDescription="Actualiser les cours"/>
+</FrameLayout>

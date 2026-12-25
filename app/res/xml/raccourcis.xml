@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="bilan" android:enabled="true" android:icon="@drawable/r_bilan" android:shortcutShortLabel="@string/r_bilan">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="app.embellie" android:targetClass="app.embellie.MainActivity"><extra android:name="s" android:value="onglet:bilan"/></intent>
+    </shortcut>
+    <shortcut android:shortcutId="ajout" android:enabled="true" android:icon="@drawable/r_ajout" android:shortcutShortLabel="@string/r_ajout">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="app.embellie" android:targetClass="app.embellie.MainActivity"><extra android:name="s" android:value="ajout"/></intent>
+    </shortcut>
+    <shortcut android:shortcutId="cherche" android:enabled="true" android:icon="@drawable/r_cherche" android:shortcutShortLabel="@string/r_cherche">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="app.embellie" android:targetClass="app.embellie.MainActivity"><extra android:name="s" android:value="cherche"/></intent>
+    </shortcut>
+</shortcuts>

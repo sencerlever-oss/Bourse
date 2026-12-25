@@ -1,0 +1,16 @@
+<resources>
+    <color name="ciel">#E4E6F5</color>
+    <color name="icone">#D3F3E4</color>
+    <string name="widget_desc">Ton portefeuille et tes valeurs, avec leurs logos et la courbe du jour</string>
+    <style name="App" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/ciel</item>
+        <item name="android:colorAccent">#2C4BFF</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="android:windowSplashScreenBackground">@color/ciel</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>
